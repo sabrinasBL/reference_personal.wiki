@@ -14,15 +14,16 @@
 * https://www.fontsquirrel.com/fonts/assistant (EXTRA LIGHT)
 * https://www.fontsquirrel.com/fonts/barlow
 * [Caviar Dreams](https://www.fontsquirrel.com/fonts/Caviar-Dreams) - That e messes things up for long blocks of text, but could be cool for a hipstery project with only header text
-* https://www.fontsquirrel.com/fonts/catamaran
-* https://fonts.google.com/specimen/Libre+Franklin
-* https://fonts.google.com/specimen/Work+Sans
-* https://fonts.google.com/specimen/Merriweather+Sans
-* https://www.monotype.com/fonts/classic-grotesque/
-* https://fonts.google.com/specimen/Raleway
-* https://fonts.google.com/specimen/Poppins
-* https://fonts.google.com/specimen/Exo+2 - long texts
+* [Catamaran](https://www.fontsquirrel.com/fonts/catamaran)
+* [Librea Frankling](https://fonts.google.com/specimen/Libre+Franklin)
+* [Work Sans](https://fonts.google.com/specimen/Work+Sans)
+* [Merriweather Sans](https://fonts.google.com/specimen/Merriweather+Sans)
+* [Classic Grotesque](https://www.monotype.com/fonts/classic-grotesque/)
+* [Raleway](https://fonts.google.com/specimen/Raleway)
+* [Poppins](https://fonts.google.com/specimen/Poppins)
+* [Exo 2](https://fonts.google.com/specimen/Exo+2) - long texts
 * [Objectivity](https://www.fontsquirrel.com/fonts/objectivity?filter%5Bclassifications%5D%5B0%5D=sans+serif&filter%5Bfamily_size%5D=8)
+* [BASICALINE](https://befonts.com/basicaline-font-family.html) - only for all-caps headlines, designy, free for personal use
 
 **Sources**
 * [Font Squirrel](https://www.fontsquirrel.com)
