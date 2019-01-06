@@ -20,6 +20,7 @@
 * https://fonts.google.com/specimen/Raleway
 * https://fonts.google.com/specimen/Poppins
 * https://fonts.google.com/specimen/Exo+2 - long texts
+* [Objectivity](https://www.fontsquirrel.com/fonts/objectivity?filter%5Bclassifications%5D%5B0%5D=sans+serif&filter%5Bfamily_size%5D=8)
 
 **Sources**
 * [Font Squirrel](https://www.fontsquirrel.com)
