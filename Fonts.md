@@ -16,6 +16,7 @@
 * https://fonts.google.com/specimen/Merriweather+Sans
 * https://www.monotype.com/fonts/classic-grotesque/
 * https://fonts.google.com/specimen/Raleway
+* https://fonts.google.com/specimen/Poppins
 
 **Sources**
 * [Font Squirrel](https://www.fontsquirrel.com)
