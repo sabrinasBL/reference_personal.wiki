@@ -1,4 +1,4 @@
-**Desired Features:
+**Desired Features**
 * At least italic, bold, and bold italic. Lightweight is a nice addition.
 * Scales well - looks good in large headers as well as smaller blocks of text
 * Good numberic visuals
