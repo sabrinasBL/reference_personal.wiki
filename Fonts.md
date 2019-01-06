@@ -13,7 +13,6 @@
 * https://www.fontsquirrel.com/fonts/catamaran
 * https://fonts.google.com/specimen/Work+Sans
 * https://fonts.google.com/specimen/Merriweather+Sans
-* https://www.myfonts.com/topwebfonts/
 * https://www.monotype.com/fonts/classic-grotesque/
 
 **Sources**
@@ -21,4 +20,5 @@
 * https://fonts.google.com
 * https://www.myfonts.com/
 * https://www.monotype.com/fonts/
+* https://www.myfonts.com/topwebfonts/
 * Basically it's a giant rabbit hole that is completely unnecessary so why am I spending hours looking at fonts?
