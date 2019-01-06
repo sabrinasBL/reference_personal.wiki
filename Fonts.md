@@ -6,3 +6,9 @@ Note: look for fonts that have at least italic, bold, and bold italic. Lightweig
 * https://www.fontsquirrel.com/fonts/body
 * https://www.fontsquirrel.com/fonts/assistant (EXTRA LIGHT)
 * https://www.fontsquirrel.com/fonts/barlow
+* [Caviar Dreams](https://www.fontsquirrel.com/fonts/Caviar-Dreams) That e messes things up for long blocks of text, but could be cool for a hipstery project with only header text
+* https://www.fontsquirrel.com/fonts/catamaran
+* https://fonts.google.com/specimen/Work+Sans
+* https://fonts.google.com/specimen/Merriweather+Sans
+* https://www.myfonts.com/topwebfonts/
+* Basically it's a giant rabbit hole that is completely unnecessary so why am I spending hours looking at fonts?
