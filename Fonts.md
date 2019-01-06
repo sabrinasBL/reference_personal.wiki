@@ -19,12 +19,16 @@
 * [Work Sans](https://fonts.google.com/specimen/Work+Sans)
 * [Merriweather Sans](https://fonts.google.com/specimen/Merriweather+Sans)
 * [Classic Grotesque](https://www.monotype.com/fonts/classic-grotesque/)
+* [Palanquin](https://www.fontsquirrel.com/fonts/palanquin)
 * [Raleway](https://fonts.google.com/specimen/Raleway)
 * [Poppins](https://fonts.google.com/specimen/Poppins)
 * [Exo 2](https://fonts.google.com/specimen/Exo+2) - long texts
 * [Objectivity](https://www.fontsquirrel.com/fonts/objectivity?filter%5Bclassifications%5D%5B0%5D=sans+serif&filter%5Bfamily_size%5D=8)
 * [BASICALINE](https://befonts.com/basicaline-font-family.html) - only for all-caps headlines, designy, free for personal use
 * https://befonts.com/animosa-font-family.html 5 weights, free
+* https://www.fontsquirrel.com/fonts/fivo-sans eh on small
+* [Jost](https://www.fontsquirrel.com/fonts/jost)
+* [Overpass](https://www.fontsquirrel.com/fonts/overpass)
 
 **Sources**
 * [Font Squirrel](https://www.fontsquirrel.com)
