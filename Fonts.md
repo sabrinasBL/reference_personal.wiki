@@ -9,10 +9,10 @@
 
 **Free Options**
 * [Arimo](https://www.fontsquirrel.com/fonts/arimo)
-* https://www.fontsquirrel.com/fonts/arsenal
-* https://www.fontsquirrel.com/fonts/body
-* https://www.fontsquirrel.com/fonts/assistant (EXTRA LIGHT)
-* https://www.fontsquirrel.com/fonts/barlow
+* [Arsenal](https://www.fontsquirrel.com/fonts/arsenal)
+* [Body](https://www.fontsquirrel.com/fonts/body)
+* [Assistant](https://www.fontsquirrel.com/fonts/assistant) (EXTRA LIGHT)
+* [Barlow](https://www.fontsquirrel.com/fonts/barlow)
 * [Caviar Dreams](https://www.fontsquirrel.com/fonts/Caviar-Dreams) - That e messes things up for long blocks of text, but could be cool for a hipstery project with only header text
 * [Catamaran](https://www.fontsquirrel.com/fonts/catamaran)
 * [Librea Frankling](https://fonts.google.com/specimen/Libre+Franklin)
@@ -24,6 +24,7 @@
 * [Exo 2](https://fonts.google.com/specimen/Exo+2) - long texts
 * [Objectivity](https://www.fontsquirrel.com/fonts/objectivity?filter%5Bclassifications%5D%5B0%5D=sans+serif&filter%5Bfamily_size%5D=8)
 * [BASICALINE](https://befonts.com/basicaline-font-family.html) - only for all-caps headlines, designy, free for personal use
+* https://befonts.com/animosa-font-family.html 5 weights, free
 
 **Sources**
 * [Font Squirrel](https://www.fontsquirrel.com)
