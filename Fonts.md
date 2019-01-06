@@ -1,4 +1,7 @@
-Note: look for fonts that have at least italic, bold, and bold italic. Lightweight is a nice addition
+**Desired Features:
+* At least italic, bold, and bold italic. Lightweight is a nice addition.
+* Scales well - looks good in large headers as well as smaller blocks of text
+* Good numberic visuals
 
 **Free Options**
 * [Arimo](https://www.fontsquirrel.com/fonts/arimo)
