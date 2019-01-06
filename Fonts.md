@@ -32,4 +32,5 @@
 
 **Test Text**
 * **@!^70% of >300 + 1/2#__ 1-23456789.0
-* WIN NUMBERS: Scores above 20% quickly zig
+* win numbers: Scores above 20% quickly zig
+* WIN NUMBERS: SCORES ABOVE 20% QUICKLY ZIG
