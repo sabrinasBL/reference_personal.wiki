@@ -15,6 +15,7 @@
 * https://fonts.google.com/specimen/Work+Sans
 * https://fonts.google.com/specimen/Merriweather+Sans
 * https://www.monotype.com/fonts/classic-grotesque/
+* https://fonts.google.com/specimen/Raleway
 
 **Sources**
 * [Font Squirrel](https://www.fontsquirrel.com)
