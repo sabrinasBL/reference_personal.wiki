@@ -15,3 +15,4 @@
 ## Design
 * [Color Palettes](https://mycolor.space)
   * [Example Palette I use](https://mycolor.space/?hex=%2314A989&sub=1)
+* [Fonts](https://github.com/sabrinasBL/reference_personal/wiki/Fonts)
