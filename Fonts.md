@@ -14,4 +14,11 @@
 * https://fonts.google.com/specimen/Work+Sans
 * https://fonts.google.com/specimen/Merriweather+Sans
 * https://www.myfonts.com/topwebfonts/
+* https://www.monotype.com/fonts/classic-grotesque/
+
+**Sources**
+* https://www.fontsquirrel.com
+* https://fonts.google.com
+* https://www.myfonts.com/
+* https://www.monotype.com/fonts/
 * Basically it's a giant rabbit hole that is completely unnecessary so why am I spending hours looking at fonts?
