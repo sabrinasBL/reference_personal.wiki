@@ -1,7 +1,8 @@
 **Desired Features**
 * At least italic, bold, and bold italic. Lightweight is a nice addition.
 * Scales well - looks good in large headers as well as smaller blocks of text
-* Good numeric visuals
+* Good numeric and symbolic visuals (* <> % $ # ! ) currency, fraction signs
+  * Tabular vs Oldstyle numbers?
 * [Overview](https://design.google/library/choosing-web-fonts-beginners-guide/)
 
 **Free Options**
@@ -12,11 +13,13 @@
 * https://www.fontsquirrel.com/fonts/barlow
 * [Caviar Dreams](https://www.fontsquirrel.com/fonts/Caviar-Dreams) - That e messes things up for long blocks of text, but could be cool for a hipstery project with only header text
 * https://www.fontsquirrel.com/fonts/catamaran
+* https://fonts.google.com/specimen/Libre+Franklin
 * https://fonts.google.com/specimen/Work+Sans
 * https://fonts.google.com/specimen/Merriweather+Sans
 * https://www.monotype.com/fonts/classic-grotesque/
 * https://fonts.google.com/specimen/Raleway
 * https://fonts.google.com/specimen/Poppins
+* https://fonts.google.com/specimen/Exo+2 - long texts
 
 **Sources**
 * [Font Squirrel](https://www.fontsquirrel.com)
