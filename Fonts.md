@@ -3,6 +3,8 @@
 * Scales well - looks good in large headers as well as smaller blocks of text
 * Good numeric and symbolic visuals (* <> % $ # ! ) currency, fraction signs
   * Tabular vs Oldstyle numbers?
+* Free
+* Sans Serif
 * [Overview](https://design.google/library/choosing-web-fonts-beginners-guide/)
 
 **Free Options**
