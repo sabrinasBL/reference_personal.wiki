@@ -10,7 +10,7 @@
 **Free Options**
 * [Arimo](https://www.fontsquirrel.com/fonts/arimo)
 * [Arsenal](https://www.fontsquirrel.com/fonts/arsenal)
-* [Body](https://www.fontsquirrel.com/fonts/body)
+* [Body](https://www.fontsquirrel.com/fonts/body) - free for personal use only
 * [Assistant](https://www.fontsquirrel.com/fonts/assistant) (EXTRA LIGHT)
 * [Barlow](https://www.fontsquirrel.com/fonts/barlow)
 * [Caviar Dreams](https://www.fontsquirrel.com/fonts/Caviar-Dreams) - That e messes things up for long blocks of text, but could be cool for a hipstery project with only header text
