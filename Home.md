@@ -16,3 +16,7 @@
 * [Color Palettes](https://mycolor.space)
   * [Example Palette I use](https://mycolor.space/?hex=%2314A989&sub=1)
 * [Fonts](https://github.com/sabrinasBL/reference_personal/wiki/Fonts)
+
+## Random Data Generator
+* [Mockaroo](https://www.mockaroo.com/) - web interface, generates csv
+* [Faker](https://github.com/joke2k/faker) - Python package
