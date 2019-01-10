@@ -23,4 +23,4 @@
 * [Mockaroo](https://www.mockaroo.com/) - web interface, generates csv
 * [Faker](https://github.com/joke2k/faker) - Python package
   * [Faker tutorial](https://kishstats.com/python/2018/04/04/faker-demo-python.html)
-* (CSV Faker)[https://github.com/pereorga/csvfaker]
+* [CSV Faker](https://github.com/pereorga/csvfaker)
