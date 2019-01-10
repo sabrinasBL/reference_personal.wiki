@@ -4,8 +4,8 @@
 * [matplotlib.pyplot tutorial](https://matplotlib.org/tutorials/introductory/pyplot.html) - this is a completely different framework than ggplot
 * [ggplot](http://ggplot.yhathq.com/) - this is similar to ggplot2 in R, although the syntax is not 100% transferable
 * [pandas dataframe](https://pandas.pydata.org/pandas-docs/version/0.23.4/generated/pandas.DataFrame.html)
-* (Jupyter Notebook Tutorial - Beginners)[https://www.dataquest.io/blog/jupyter-notebook-tutorial/]
-* (Jupyter Notebook Tutorial - Advanced)[https://www.dataquest.io/blog/advanced-jupyter-notebooks-tutorial/]
+* [Jupyter Notebook Tutorial - Beginners](https://www.dataquest.io/blog/jupyter-notebook-tutorial/)
+* [Jupyter Notebook Tutorial - Advanced](https://www.dataquest.io/blog/advanced-jupyter-notebooks-tutorial/)
 
 ## R
 * [ggplot2 tutorial](http://r-statistics.co/Complete-Ggplot2-Tutorial-Part1-With-R-Code.html) - this is similar to ggplot in python, although the syntax is not 100% transferable
