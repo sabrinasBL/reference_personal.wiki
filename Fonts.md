@@ -15,6 +15,7 @@
 * [Barlow](https://www.fontsquirrel.com/fonts/barlow)
 * [Caviar Dreams](https://www.fontsquirrel.com/fonts/Caviar-Dreams) - That e messes things up for long blocks of text, but could be cool for a hipstery project with only header text
 * [Catamaran](https://www.fontsquirrel.com/fonts/catamaran)
+* [Krub](https://fonts.google.com/specimen/Krub) - Thai, slightly rounded
 * [Librea Frankling](https://fonts.google.com/specimen/Libre+Franklin)
 * [Work Sans](https://fonts.google.com/specimen/Work+Sans)
 * [Merriweather Sans](https://fonts.google.com/specimen/Merriweather+Sans)
