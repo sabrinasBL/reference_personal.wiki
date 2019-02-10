@@ -13,6 +13,9 @@
 * [aesthetic mappings in ggplot2](https://ggplot2.tidyverse.org/reference/aes.html)
 * [Introduction to R](http://www.cookbook-r.com/)
   * [R Graphs](http://www.cookbook-r.com/Graphs/)
+* [Mapping](https://www.reddit.com/r/RStudio/comments/aoy1kt/mapping/) (reddit q)
+  * [sf](https://cran.r-project.org/web/packages/sf/index.html) - transformations/calcs
+  * [leaflet](https://rstudio.github.io/leaflet/)
 
 ## Design
 * [Color Palettes](https://mycolor.space)
